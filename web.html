@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<header>
+    <h1> Feria de Tecnología Web 2025 </h1>
+    <nav>
+        <a href="" id="Ponencias"> Ponencias </a> <br>
+        <a href=""> Programa </a> <br>
+        <a href=""> Inscripción </a> <br>
+    </nav>
+</header>
+
+<main>
+    <section id="Ponencias">
+        <h2> Ponencias destacadas </h2>
+        <article>
+            <h3> HTML </h3>
+            <img src="https://imgs.search.brave.com/vgfaDUUV_hU8lqnFPXtjSoRLCSZZteYusTsW8zuHEIw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy82/LzYxL0hUTUw1X2xv/Z29fYW5kX3dvcmRt/YXJrLnN2Zw" alt="Logo de HTML">
+            <p> El lenguaje de marcado estándar para crear páginas web. </p>
+            <strong>
+                Ponente: Ana García
+            </strong>
+            <em>
+                Fecha: 15 de marzo de 2025
+            </em>
+        </article>
+        <article>
+            <h3> CSS </h3>
+            <img src="https://imgs.search.brave.com/FtBhWtE5Hgb2LAtPwBLwh-3dOhv_jCe2vTrvx_o8JKE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dmVjdG9ybG9nby56/b25lL2xvZ29zL3cz/X2Nzcy93M19jc3Mt/b2ZmaWNpYWwuc3Zn" alt="logo de CSS">
+            <p> El lenguaje de estilos utilizado para describir la presentación de un documento HTML. </p>
+            <strong>
+                Ponente: Luis Fernández 
+            </strong>
+            <em>
+                Fecha: 16 de marzo de 2025
+            </em>
+        </article>
+        <article>
+            <h3> JS </h3>
+            <img src="https://imgs.search.brave.com/JyNC-vUxJRFyDhCPzWKr0ib9QxLB1kzCSPpuY_pbdME/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dzNzY2hvb2xzLmNv/bS9qcy9pbWdfamF2/YXNjcmlwdF80ODAu/anBn" alt="logo de JS">
+            <p> El lenguaje de programación que permite implementar funcionalidades complejas en páginas web. </p>
+            <strong>
+                Ponente: María López    
+            </strong>
+            <em>
+                Fecha: 17 de marzo de 2025
+            </em>
+        </article>
+    </section>
+    <section id="programa">
+      <h2> Programa del evento </h2>  
+      <table border ="2">
+        <thead>
+            <tr>    
+                <th> Día </th>
+                <th> Hora </th>
+                <th> Ponencia </th>
+                <th> Ponente </th>
+                <th> Sala </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td> 15 de marzo de 2025 </td>
+                <td> 10:00 - 11:30 </td>
+                <td> HTML </td>
+                <td> Ana García </td>
+                <td> Sala A </td>
+            </tr>
+            <tr>
+                <td> 15 de marzo de 2025 </td>
+                <td> 12:00 - 13:30 </td>
+                <td> CSS </td>
+                <td> Luis Fernández </td>
+                <td> Sala B </td>
+            </tr>
+            <tr>
+                <td> 15 de marzo de 2025 </td>
+                <td> 14:00 - 15:30 </td>
+                <td> JS </td>
+                <td> María López </td>
+                <td> Sala C </td>
+            </tr>
+            <tr>
+                <td> 16 de marzo de 2025 </td>
+                <td> 10:00 - 11:30 </td>
+                <td> JS </td>
+                <td> María López </td>
+                <td> Sala C </td>
+            </tr>
+            <tr>
+                <td> 16 de marzo de 2025 </td>
+                <td> 12:00 - 13:30 </td>
+                <td> HTML </td>
+                <td> Ana García </td>
+                <td> Sala A </td>
+            </tr>
+        </tbody>
+        <caption> Tabla del programa de la feria </caption>
+      </table>
+    </section>
+    <section id="inscripcion">
+        <h2> Formulario de inscripción </h2>
+        <form action="procesar.php" method = "post">
+            <label for="nombre"> Nombre completo: </label>
+            <input type="text" id="nombre" name="nombre" required> <br>
+
+            <label for="email"> Correo electrónico: </label>
+            <input type="email" id="email" name="email" required> <br>
+
+            <label for="telefono"> telefono </label>
+            <input type="tel" id="telefono" name="telefono"> <br>
+
+            <label for="fecha de nacimiento"> fecha de nacimiento </label>
+            <input type="date" id="fecha de nacimiento" name="fecha de nacimiento"> <br>
+
+            <label for="tipo de entrada"> elija un tipo de entrada: </label>
+            <select id="tipo de entrada" name="tipo de entrada">
+                <option value="general"> General - $50 </option>
+                <option value="estudiante"> Estudiante - $30 </option>
+                <option value="vip"> VIP - $100 </option>
+
+                <label for="talleres"> tipos de talleres: </label>
+                <select id="talleres" name="talleres" multiple>
+                    <option value="html"> Taller de HTML </option>
+                    <option value="css"> Taller de CSS </option>
+                    <option value="js"> Taller de JS </option>
+                </select> <br>
+
+                      <label for=" pais"> Pais </label>
+                   <select id="pais" name="Ciudad o pais">
+                      <option value="Argentina"> España </option>
+                      <option value="Brasil"> Francia </option>
+                      <option value="Chile"> Italia </option>
+                      <option value="Colombia"> Inglaterra </option>
+                   </select> <br>
+
+                   <label for="Ciudad"> Ciudad </label>
+                     <select id="Ciudad" name="Ciudad">
+                         <option value="Buenos Aires"> Madrid </option>
+                         <option value="Rio de Janeiro"> Paris </option>
+                         <option value="Santiago"> Roma </option>
+                         <option value="Bogota"> Londres </option>
+                        </select> <br> 
+
+                        <label for="Comentario"> comentario extra</label> <br>
+                        <textarea id="Comentario" name="Comentario" rows="4" cols="50" placeholder="Escribe aquí tus comentarios..."></textarea> <br>
+
+                        <label for="for"> Aceptar terminos</label>
+                        <input type="checkbox"> <br>
+
+            <input type="submit" value="Enviar">
+        </form>
+    </section>
+    <footer>
+        <p> © 2025 Feria de Tecnología Web </p> <br>
+        <a href=""> Ver codigo en GitHub</a>
+    </footer>
+</main>
+
+</html>
